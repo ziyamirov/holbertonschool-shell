@@ -1,1 +1,2 @@
-#!/bin/bashnwhoami
+#!/bin/bash
+whoami
